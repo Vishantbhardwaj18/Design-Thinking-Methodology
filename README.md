@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Design Thinking & Methodology — Group 09: Designing Pedagogies for Every Learning Style" width="100%">
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Course-21DCS2MP-5E2A2F" alt="Course 21DCS2MP">
