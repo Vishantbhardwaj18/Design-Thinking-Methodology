@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Design Thinking & Methodology — Group 09: Designing Pedagogies for Every Learning Style" width="100%">
+  <img src="assets/banner.png" alt="Design Thinking & Methodology — Group 09: Designing Pedagogies for Every Learning Style" width="100%">
 </p>
 
 <p align="center">
@@ -14,8 +14,6 @@
 > **Topic:** Designing pedagogies in line with the different learning styles of students to provide an immersive learning experience.
 
 This repository holds Group 09's project for **Design Thinking and Methodology (21DCS2MP)**. Using the design thinking process, the project studies how students with different learning preferences — **visual, auditory, kinesthetic, reading/writing and social** — experience the classroom, maps the people who shape that experience, and generates and ranks ideas for personalized, immersive and technology-enabled teaching.
-
-📄 **[View the presentation (PDF)](presentation/Group-09-DTM-Presentation.pdf)** · 📥 **[Download the original (PPTX)](presentation/Group-09-DTM-Presentation.pptx)** · 🖼️ **[Slide gallery](docs/slide-gallery.md)**
 
 ---
 
@@ -272,7 +270,7 @@ Design-Thinking-Methodology/
 │   ├── ideation-divergence.md         ← all 60 ideas from the divergence round
 │   └── slide-gallery.md               ← every slide as an image
 └── assets/
-    ├── banner.svg
+    ├── banner.png                     ← header image
     └── slides/                        ← slide-01.jpg … slide-19.jpg
 ```
 
